@@ -16,19 +16,19 @@ g++ %FLAGS% -o matrix.exe src\main.cpp %PARTS%
 if errorlevel 1 goto failed
 
 echo Compiling test_operations.exe  (Rzan)
-g++ %FLAGS% -o test_operations.exe member_tests\test_operations.cpp %PARTS%
+g++ %FLAGS% -o test_operations.exe "member tests\test_operations.cpp" %PARTS%
 if errorlevel 1 goto failed
 
 echo Compiling test_linear.exe      (Mohamed)
-g++ %FLAGS% -o test_linear.exe member_tests\test_linear.cpp %PARTS%
+g++ %FLAGS% -o test_linear.exe "member tests\test_linear.cpp" %PARTS%
 if errorlevel 1 goto failed
 
 echo Compiling test_parser.exe      (Martin)
-g++ %FLAGS% -o test_parser.exe member_tests\test_parser.cpp %PARTS%
+g++ %FLAGS% -o test_parser.exe "member tests\test_parser.cpp" %PARTS%
 if errorlevel 1 goto failed
 
 echo Compiling test_format.exe      (Roger)
-g++ %FLAGS% -o test_format.exe member_tests\test_format.cpp %PARTS%
+g++ %FLAGS% -o test_format.exe "member tests\test_format.cpp" %PARTS%
 if errorlevel 1 goto failed
 
 echo BUILD OK
